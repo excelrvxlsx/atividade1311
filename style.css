@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+/*Explique a linah de codigo em portugues*/
+
+body{
+    font-family:Arial, Helvetica, sans-serif; /* Define a fonte padrão do corpo do documento como Arial, com Helvetica e sans-serif como alternativas caso Arial não esteja disponível */
+    background: #ffffff; /* Define a cor de fundo do corpo do documento como preto */
+    color: #000000; /* Define a cor do texto como branco */
+    line-height: 1.6; /* Define a altura da linha do texto para 1.6 vezes o tamanho da fonte, melhorando a legibilidade */
+    padding: 20px; /* Adiciona um espaçamento interno de 20 pixels ao redor do conteúdo do corpo do documento */
+}
+
+
+header{
+    background: #910404; /* Define a cor de fundo do cabeçalho como um tom de cinza escuro */
+    padding: 10px 0; /* Adiciona um espaçamento interno de 10 pixels na parte superior e inferior do cabeçalho */
+    text-align: center; /* Centraliza o texto dentro do cabeçalho */
+    margin-bottom: 20px; /* Adiciona uma margem inferior de 20 pixels ao cabeçalho, separando-o do conteúdo abaixo */
+   
+}
+
+nav ul li{
+    display: inline; /* Exibe os itens da lista de navegação em linha, ao invés de em bloco */
+    margin-right: 15px; /* Adiciona uma margem direita de 15 pixels entre os itens da lista */
+
+
+}
+
+nav ul li a{
+    color: #ffffff; /* Define a cor dos links na navegação como branco */
+    text-decoration: none; /* Remove o sublinhado dos links */
+    font-weight: bold; /* Define o peso da fonte dos links como negrito */
+}
+
+.container{
+    display:flex; /* Define o contêiner como um contêiner flexível */
+    flex-wrap: wrap; /* Permite que os itens dentro do contêiner flexível quebrem para a próxima linha, se necessário */
+    gap: 20px; /* Adiciona um espaçamento de 20 pixels entre os itens dentro do contêiner flexível */
+    justify-content: center; /* Centraliza os itens dentro do contêiner flexível horizontalmente */
+    padding: 15px; /* Adiciona um espaçamento interno de 15 pixels ao redor do conteúdo do contêiner */
+}
+
+
+
+.card{
+    width: 300px; /* Define a largura das cartas como 300 pixels */
+    background-color: bisque; /* Define a cor de fundo das cartas como um tom de cinza escuro */
+    border-radius: 14px; /* Adiciona cantos arredondados às cartas com um raio de 14 pixels */
+    overflow: hidden; /* Oculta qualquer conteúdo que ultrapasse os limites das cartas */
+    font-family: Arial, sans-serif; /* Define a fonte das cartas como Arial, com Helvetica e sans-serif como alternativas */
+}
+
+.card img{
+    width: 100%; /* Define a largura da imagem dentro da carta para ocupar 100% da largura da carta */
+    height: 100px; /* Define a altura da imagem dentro da carta como 100 pixels */
+    object-fit: cover; /* Ajusta a imagem para cobrir completamente o espaço designado, cortando partes se necessário */
+    display: block; /* Define a imagem como um elemento de bloco, removendo qualquer espaço em branco abaixo dela */
+}
+
+.card p{
+    font-weight: bold; /* Define o peso da fonte do parágrafo dentro da carta como negrito */
+    font-size: 1.2em; /* Define o tamanho da fonte do parágrafo dentro da carta como 1.2 vezes o tamanho da fonte padrão */
+    padding: 18px 12px 18px 12px; /* Adiciona um espaçamento interno de 18 pixels na parte superior e inferior, e 12 pixels nas laterais do parágrafo dentro da carta */
+    margin: 0; /* Remove qualquer margem ao redor do parágrafo dentro da carta */
+}
+
+footer{
+    text-align: center; /* Centraliza o texto dentro do rodapé */;
+    padding: 10px ; /* Adiciona um espaçamento interno de 10 pixels na parte superior e inferior do rodapé */
+    background-color: #333333; /* Define a cor de fundo do rodapé como um tom de cinza escuro */
+    color: #ffffff; /* Define a cor do texto no rodapé como branco */
+    position: fixed; /* Define a posição do rodapé como fixa, permanecendo visível mesmo ao rolar a página */
+    bottom: 0; /* Posiciona o rodapé na parte inferior da janela de visualização */
+    width: 100%; /* Define a largura do rodapé para ocupar 100% da largura da janela de visualização */
+    
+}
+
+.fundo{
+    background-color: #b10707; /* Define a cor de fundo do elemento com a classe "fundo" como branco */
+}
+
+ .veja{
+    background-color: #ff1818; /* Define a cor de fundo do elemento com a classe "veja" dentro da carta como um tom de cinza escuro */
+    color: #ffffff; /* Define a cor do texto do elemento com a classe "veja" dentro da carta como branco */
+    text-align: center; /* Centraliza o texto dentro do elemento com a classe "veja" dentro da carta */
+    padding: 10px; /* Adiciona um espaçamento interno de 10 pixels ao redor do conteúdo do elemento com a classe "veja" dentro da carta */
+    text-decoration: none; /* Remove o sublinhado do texto dentro do elemento com a classe "veja" dentro da carta */
+    display: block; /* Define o elemento com a classe "veja" dentro da carta como um elemento de bloco */
+}
+ .vejo{
+    background-color: #ff1818; /* Define a cor de fundo do elemento com a classe "veja" dentro da carta como um tom de cinza escuro */
+    color: #ffffff; /* Define a cor do texto do elemento com a classe "veja" dentro da carta como branco */
+    text-align: center; /* Centraliza o texto dentro do elemento com a classe "veja" dentro da carta */
+    padding: 10px; /* Adiciona um espaçamento interno de 10 pixels ao redor do conteúdo do elemento com a classe "veja" dentro da carta */
+    text-decoration: none; /* Remove o sublinhado do texto dentro do elemento com a classe "veja" dentro da carta */
+    display: block; /* Define o elemento com a classe "veja" dentro da carta como um elemento de bloco */
+    
+}
